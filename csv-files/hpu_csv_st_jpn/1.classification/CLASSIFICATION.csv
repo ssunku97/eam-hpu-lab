@@ -1,0 +1,5 @@
+CLASSIFICATIONID,ASSETATTRID,DATATYPE,UNIT
+SubstationTransformer,numberOfCustomers,数字,
+SubstationTransformer,Feeder,英数字,
+Feeder,numberOfCustomers,数字,
+Substation,numberOfCustomers,数字,

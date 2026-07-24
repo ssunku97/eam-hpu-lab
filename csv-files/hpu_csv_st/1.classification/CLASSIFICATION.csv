@@ -1,0 +1,5 @@
+CLASSIFICATIONID,ASSETATTRID,DATATYPE,UNIT
+SubstationTransformer,numberOfCustomers,NUMERIC,
+SubstationTransformer,Feeder,ALN,
+Feeder,numberOfCustomers,NUMERIC,
+Substation,numberOfCustomers,NUMERIC,
